@@ -1,24 +1,12 @@
 {
   "name": "ssh-poc",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/harishanth-achieve-erp/SSH-POC.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "description": "POC: download bank reports over SFTP and save them to MongoDB",
+  "private": true,
   "type": "module",
-  "bugs": {
-    "url": "https://github.com/harishanth-achieve-erp/SSH-POC/issues"
-  },
-  "homepage": "https://github.com/harishanth-achieve-erp/SSH-POC#readme",
-  "dependencies": {
-    "ssh2-sftp-client": "^13.0.1"
+  "scripts": {
+    "report": "node bank-server/create-report.js",
+    "bank": "node bank-server/server.js",
+    "sync": "node node-server/download.js"
   }
 }

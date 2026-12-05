@@ -1,2 +1,4 @@
 node_modules/
 .env
+node-server/downloads/
+bank-server/host_key
