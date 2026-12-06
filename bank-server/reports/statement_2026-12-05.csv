@@ -1,0 +1,6 @@
+txn_id,date,description,amount,type
+TXN1001,2026-12-05,Customer payment INV-501,12500,CREDIT
+TXN1002,2026-12-05,Supplier payment PO-88,8000,DEBIT
+TXN1003,2026-12-05,Bank charges,150,DEBIT
+TXN1004,2026-12-05,Customer payment INV-502,7250,CREDIT
+TXN1005,2026-12-05,Salary transfer,45000,DEBIT

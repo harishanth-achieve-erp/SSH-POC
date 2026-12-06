@@ -1,1 +1,37 @@
-[]
+[
+  {
+    "txn_id": "TXN1001",
+    "date": "2026-12-05",
+    "description": "Customer payment INV-501",
+    "amount": 12500,
+    "type": "CREDIT"
+  },
+  {
+    "txn_id": "TXN1002",
+    "date": "2026-12-05",
+    "description": "Supplier payment PO-88",
+    "amount": 8000,
+    "type": "DEBIT"
+  },
+  {
+    "txn_id": "TXN1003",
+    "date": "2026-12-05",
+    "description": "Bank charges",
+    "amount": 150,
+    "type": "DEBIT"
+  },
+  {
+    "txn_id": "TXN1004",
+    "date": "2026-12-05",
+    "description": "Customer payment INV-502",
+    "amount": 7250,
+    "type": "CREDIT"
+  },
+  {
+    "txn_id": "TXN1005",
+    "date": "2026-12-05",
+    "description": "Salary transfer",
+    "amount": 45000,
+    "type": "DEBIT"
+  }
+]

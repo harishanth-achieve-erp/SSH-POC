@@ -7,6 +7,12 @@
   "scripts": {
     "report": "node bank-server/create-report.js",
     "bank": "node bank-server/server.js",
-    "sync": "node node-server/download.js"
+    "sync": "node node-server/download.js",
+    "save": "node node-server/save-to-mongo.js"
+  },
+  "dependencies": {
+    "mongodb": "^7.10.0",
+    "ssh2": "^1.17.0",
+    "ssh2-sftp-client": "^13.0.1"
   }
 }
